@@ -1,0 +1,5 @@
+# Module: gclient.data.prompt_tip_color_data
+
+__file__ = 'D:\\Steam\\steamapps\\common\\BLOODSTRIKE\\Package\\Script\\Python/gclient/data/prompt_tip_color_data.py'
+__name__ = 'gclient.data.prompt_tip_color_data'
+__package__ = 'gclient.data'
